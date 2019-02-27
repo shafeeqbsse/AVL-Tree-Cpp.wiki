@@ -1,3 +1,2 @@
 * Home
-* * Dashboard
-* * 
+ * Dashboard
